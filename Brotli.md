@@ -31,8 +31,4 @@ Contains all methods, properties, classes, etc. relating to Brotli.
 * [Operation](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Operation)
 
 ## Properties
-* [DecoderVersion](https://github.com/charonn0/RB-Brotli/wiki/Brotli.DecoderVersion)
-* [EncoderVersion](https://github.com/charonn0/RB-Brotli/wiki/Brotli.EncoderVersion)
 * [IsAvailable](https://github.com/charonn0/RB-Brotli/wiki/Brotli.IsAvailable)
-* [IsDecoderAvailable](https://github.com/charonn0/RB-Brotli/wiki/Brotli.IsDecoderAvailable)
-* [IsEncoderAvailable](https://github.com/charonn0/RB-Brotli/wiki/Brotli.IsEncoderAvailable)
