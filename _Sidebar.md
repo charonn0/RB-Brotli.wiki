@@ -10,7 +10,6 @@
     * [CompressBound](https://github.com/charonn0/RB-Brotli/wiki/Brotli.CompressBound)
     * [Decode](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Decode)
     * [Encode](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encode)
-    * [Version](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Version)
   * Properties
     * [DecoderVersion](https://github.com/charonn0/RB-Brotli/wiki/Brotli.DecoderVersion)
     * [EncoderVersion](https://github.com/charonn0/RB-Brotli/wiki/Brotli.EncoderVersion)
