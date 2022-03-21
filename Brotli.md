@@ -23,7 +23,6 @@ Contains all methods, properties, classes, etc. relating to Brotli.
 * [CompressBound](https://github.com/charonn0/RB-Brotli/wiki/Brotli.CompressBound)
 * [Decode](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Decode)
 * [Encode](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encode)
-* [Version](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Version)
 
 ## Enumerations
 * [CodecOption](https://github.com/charonn0/RB-Brotli/wiki/Brotli.CodecOption)
