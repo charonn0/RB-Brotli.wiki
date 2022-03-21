@@ -10,7 +10,7 @@ Protected Enum Operation
 ```
 
 ## Remarks
-These are the possible operations that can be used when calling [CodecOption.Perform](https://github.com/charonn0/RB-Brotli/wiki/Brotli.CodecOption).
+These are the possible operations that can be used when calling [Codec.Perform](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.Perform).
 
 |Operation|Use in|Comment|
 |----|-----|-------|
