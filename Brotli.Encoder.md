@@ -19,3 +19,7 @@ This class represents a compression stream.
 * [LastError](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.LastError)
 * [MoreOutputAvailable](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.MoreOutputAvailable)
 * [Quality](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder.Quality)
+
+## Shared properties
+* [IsAvailable](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder.IsAvailable)
+* [Version](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder.Version)
