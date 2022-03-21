@@ -2,7 +2,7 @@
 
 ## Property declaration
 ```xojo 
- Dim EncoderVersion As UInt32
+ Shared Dim EncoderVersion As UInt32
 ```
 
 ## Remarks
