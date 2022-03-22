@@ -2,7 +2,7 @@
 
 ## Property declaration
 ```xojo 
- Dim Encoder As Brotli.Encoder
+ Dim Encoder As Brotli.Codec
  ```
 
 ## Remarks
