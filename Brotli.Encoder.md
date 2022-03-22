@@ -15,11 +15,10 @@ This class represents a compression stream.
 * [SetParam](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.SetParam)
 
 ## Properties
-* [IsFinished](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.IsFinished)
-* [LastError](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.LastError)
-* [MoreOutputAvailable](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.MoreOutputAvailable)
-* [Quality](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder.Quality)
+* [IsFinished As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.IsFinished)
+* [MoreOutputAvailable As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.MoreOutputAvailable)
+* [Quality As Int32](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder.Quality)
 
 ## Shared properties
-* [IsAvailable](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder.IsAvailable)
-* [Version](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder.Version)
+* [IsAvailable As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder.IsAvailable)
+* [Version As UInt32](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder.Version)
