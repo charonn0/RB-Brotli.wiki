@@ -29,8 +29,6 @@ This class implements the [Readable](http://docs.xojo.com/index.php/Readable) an
 
 ## Properties
 * [BufferedReading As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream.BufferedReading)
-* [Decoder As Codec](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream.Decoder)
-* [Encoder As Codec](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream.Encoder)
 * [IsReadable As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream.IsReadable)
 * [IsWriteable As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream.IsWriteable)
 * [LastError As Int32](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream.LastError)
