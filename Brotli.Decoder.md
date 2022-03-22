@@ -21,5 +21,5 @@ This class represents a decompression stream.
 * [MoreOutputAvailable As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.MoreOutputAvailable)
 
 ## Shared properties
-* [Version As UInt32](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Decoder.Version)
 * [IsAvailable As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Decoder.IsAvailable)
+* [Version As UInt32](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Decoder.Version)
