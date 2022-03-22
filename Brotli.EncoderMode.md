@@ -4,8 +4,8 @@
 ```xojo
 Protected Enum EncoderMode
     Generic
-    Text
-    Font
+    Text ' UTF-8
+    Font ' WOFF
     Default=EncoderMode.Generic
 ```
 
