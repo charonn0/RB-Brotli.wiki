@@ -31,4 +31,4 @@ Contains all methods, properties, classes, etc. relating to Brotli.
 * [Operation](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Operation)
 
 ## Properties
-* [IsAvailable](https://github.com/charonn0/RB-Brotli/wiki/Brotli.IsAvailable)
+* [IsAvailable As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.IsAvailable)
