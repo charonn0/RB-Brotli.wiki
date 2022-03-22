@@ -14,6 +14,6 @@ This class represents a compression or decompression stream. It is the common ab
 * [SetParam](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.SetParam)
 
 ## Properties
-* [IsFinished](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.IsFinished)
-* [LastError](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.LastError)
-* [MoreOutputAvailable](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.MoreOutputAvailable)
+* [IsFinished As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.IsFinished)
+* [LastError As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.LastError)
+* [MoreOutputAvailable As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.MoreOutputAvailable)
