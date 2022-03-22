@@ -19,6 +19,7 @@ This class represents a decompression stream.
 * [IsUsed As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Decoder.IsUsed)
 * [LastResult As DecodeResult](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Decoder.LastResult)
 * [MoreOutputAvailable As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec.MoreOutputAvailable)
+* [UseRingBufferReallocation As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Decoder.UseRingBufferReallocation)
 
 ## Shared properties
 * [IsAvailable As Boolean](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Decoder.IsAvailable)
