@@ -15,6 +15,6 @@
 
 
 ## Remarks
-Processes bytes from `ReadFrom` into the codec, and writes any bytes that were emitted to `WriteTo`. If `ReadCount` is specified then exactly `ReadCount` input bytes are read; otherwise input bytes will continue to be read until `ReadFrom.EOF=True`. Any unprocessed portion of the input is retained by the compressor until a subsequent call to this method.
+Processes bytes from `ReadFrom` into the codec, and writes any bytes that were emitted to `WriteTo`. If `ReadCount` is specified then exactly `ReadCount` input bytes are read; otherwise input bytes will continue to be read until `ReadFrom.EOF=True`. Any unprocessed portion of the input is retained by the codec until a subsequent call to this method.
 
-`Perform` does not necessarily consume data immediately. The "sliding window" determines the size of the compression buffer, and the size of the compression buffer determines how many input bytes have to be consumed in order to emit one or more output bytes.
+`Perform` does not necessarily consume data immediately. The "sliding window" used to compress determines how many input bytes have to be consumed in order to emit one or more output bytes.
