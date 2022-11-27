@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[Codec](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec).SetParam
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function SetParam(Param As Brotli.CodecOption, Value As UInt32) As Boolean
 ```
 

@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[BrotliStream](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream).Quality
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim Quality As Int32
 ```
 

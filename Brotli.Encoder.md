@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).Encoder
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class Encoder
  Inherits Brotli.Codec
 ```

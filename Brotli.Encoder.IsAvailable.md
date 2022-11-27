@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[Encoder](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder).IsDecoderAvailable
 
 ## Property declaration
-```xojo 
+```realbasic 
  Shared Dim IsAvailable As Boolean
 ```
 

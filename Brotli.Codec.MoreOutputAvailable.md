@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[Codec](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Codec).MoreOutputAvailable
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim MoreOutputAvailable As Boolean
  ```
 

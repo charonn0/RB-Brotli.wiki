@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).CompressBound
 
 ## Method Signatures
-```xojo 
+```realbasic 
  Protected Function CompressBound(DataLength As UInt64) As UInt64
 ```
 

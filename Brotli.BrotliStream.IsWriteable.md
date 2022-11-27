@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[BrotliStream](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream).IsWriteable
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim IsWriteable As Boolean
 ```
 

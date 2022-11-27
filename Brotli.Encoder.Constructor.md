@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[Encoder](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder).Constructor
 
 ## Method Signature
-```xojo 
+```realbasic 
  Sub Constructor(Quality As Int32 = Brotli.BROTLI_DEFAULT_QUALITY)
 ```
 

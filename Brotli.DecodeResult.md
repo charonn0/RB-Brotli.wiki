@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-zlib/wiki/Brotli).DecodeResult
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum DecodeResult
     Error
     Success

@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[Encoder](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder).Mode
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim Mode As Brotli.EncoderMode
 ```
 

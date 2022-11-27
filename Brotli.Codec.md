@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).Codec
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class Codec
 ```
 

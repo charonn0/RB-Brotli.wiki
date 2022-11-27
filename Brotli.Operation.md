@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-zlib/wiki/Brotli).Operation
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum Operation
     Process
     Flush

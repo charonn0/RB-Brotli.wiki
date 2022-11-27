@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).BrotliException
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class BrotliException
  Inherits RuntimeException
 ```

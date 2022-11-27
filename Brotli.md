@@ -1,7 +1,7 @@
 # Brotli
 
 ## Module declaration
-```xojo
+```realbasic
  Module Brotli
 ```
 

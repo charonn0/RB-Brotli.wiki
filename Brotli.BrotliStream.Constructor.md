@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[BrotliStream](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream).Constructor
 
 ## Method Signatures
-```xojo
+```realbasic
  // General purpose constructors
  Sub Constructor(Source As BinaryStream, Quality As Int32 = Brotli.BROTLI_DEFAULT_QUALITY)
  Sub Constructor(Source As MemoryBlock,  Quality As Int32 = Brotli.BROTLI_DEFAULT_QUALITY)
@@ -41,7 +41,7 @@ To use the protected constructors create a custom subclass of `BrotliStream` and
 ## Example
 This example creates a BrotliStream from a zero-length MemoryBlock and writes(compresses) as string into it, then it creates a second BrotliStream for reading the compressed string:
 
-```xojo
+```realbasic
   Dim data As New MemoryBlock(0)
   Dim br As New BrotliStream(data)
   br.Write("Hello, world!")

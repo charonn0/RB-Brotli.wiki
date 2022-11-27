@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).BrotliStream
 
 ## Class Declaration
-```xojo
+```realbasic
  Global Class BrotliStream
  Implements Readable,Writeable
 ```
@@ -41,7 +41,7 @@ This class implements the [Readable](http://docs.xojo.com/index.php/Readable) an
 ## Example
 This example creates an in-memory compression stream by calling [Constructor(MemoryBlock)](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream.Constructor), and writes some data that will be compressed using Brotli compression:
 
-```xojo
+```realbasic
   Dim output As New MemoryBlock(0)
   Dim compressor As New BrotliStream(output)
   compressor.Write("Hello, world!")

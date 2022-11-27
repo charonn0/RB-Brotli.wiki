@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-zlib/wiki/Brotli).EncoderMode
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum EncoderMode
     Generic
     Text ' UTF-8

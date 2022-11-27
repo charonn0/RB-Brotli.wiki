@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[Encoder](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Encoder).WindowSize
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim WindowSize As UInt32
  ```
 

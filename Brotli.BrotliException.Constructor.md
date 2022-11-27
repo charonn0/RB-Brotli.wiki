@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[BrotliException](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliException).Constructor
 
 ## Method Signatures
-```xojo 
+```realbasic 
  Sub Constructor(ErrantItem As Brotli.Decoder)
  Sub Constructor(ErrantItem As Brotli.Encoder)
 ```

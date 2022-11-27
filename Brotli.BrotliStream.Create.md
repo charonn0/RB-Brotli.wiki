@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[BrotliStream](https://github.com/charonn0/RB-Brotli/wiki/Brotli.BrotliStream).Create
 
 ## Method Signatures
-```xojo
+```realbasic
  Shared Function Create(OutputStream As FolderItem, Quality As Int32 = Brotli.BROTLI_DEFAULT_QUALITY, Overwrite As Boolean = False) As Brotli.BrotliStream
  Shared Function Create(OutputStream As Writeable,  Quality As Int32 = Brotli.BROTLI_DEFAULT_QUALITY) As Brotli.BrotliStream
 ```
@@ -22,7 +22,7 @@ Creates a new Brotli stream for writing. Compressed data will be written to the 
 ## Example
 This example demonstrates how to use the `BrotliStream.Open` and `BrotliStream.Create` shared methods in concert with the built-in `BinaryStream` class to read and write a gzip-compressed text file on the user's desktop.
 
-```xojo
+```realbasic
 Dim outfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
 Dim filestream As BinaryStream
 Dim brstream As BrotliStream

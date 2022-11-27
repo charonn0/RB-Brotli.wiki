@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-zlib/wiki/Brotli).CodecOption
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum CodecOption
     Mode=0
     Quality=1

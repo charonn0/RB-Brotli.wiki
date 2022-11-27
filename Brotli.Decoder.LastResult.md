@@ -1,7 +1,7 @@
 # [Brotli](https://github.com/charonn0/RB-Brotli/wiki/Brotli).[Decoder](https://github.com/charonn0/RB-Brotli/wiki/Brotli.Decoder).LastResult
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim LastResult As DecodeResult
  ```
 
